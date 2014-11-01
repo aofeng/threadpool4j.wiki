@@ -21,7 +21,7 @@
 </threadpool4j>
 ```
 **2、启动多线程池。**在应用的启动过程中执行线程池的初始化操作。
-```shell
+```java
 ThreadPool.getInstance().init();   // 只需执行一次
 ```
 输出的日志类似如下：
