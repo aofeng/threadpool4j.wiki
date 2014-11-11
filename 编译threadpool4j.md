@@ -11,6 +11,6 @@ ant
 ````
 会生成一个dist目录，下面有两个文件。如：
 <pre>
-threadpool4j-1.0.0-src.jar    源码jar
-threadpool4j-1.0.0.jar        用于发布的二进制jar
+threadpool4j-2.0.0-src.jar    源码jar
+threadpool4j-2.0.0.jar        用于发布的二进制jar
 </pre>
